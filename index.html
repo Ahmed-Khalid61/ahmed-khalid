@@ -74,7 +74,7 @@
 <!-- ======================== HERO ======================== -->
 <section id="hero">
   <div class="hero-bg">
-    <img class="hero-bg-image" src="images/img1.jpg" alt="Hero Background">
+    <!-- <img class="hero-bg-image" src="images/img1.jpg" alt="Hero Background"> -->
     <div class="hero-bg-grid"></div>
     <div class="hero-orb hero-orb-1"></div>
     <div class="hero-orb hero-orb-2"></div>
@@ -96,9 +96,37 @@
     </p>
 
     <div class="hero-actions" id="hero-actions">
-      <a href="#journey" class="btn-primary"><span>Explore My World</span> <span>→</span></a>
+      <a href="#journey" class="btn-primary"><span>Explore My World</span> </a>
       <a href="#connect" class="btn-outline">Let's Connect</a>
     </div>
+  </div>
+  <div class="hero-workstation" aria-hidden="true">
+    <div class="workstation-glow"></div>
+    <div class="workstation-code">
+      <div class="code-window-bar">
+        <span class="code-window-dots"><i></i><i></i><i></i></span>
+        <span class="code-file-name">portfolio.ts</span>
+        <span class="code-status">LIVE PREVIEW</span>
+      </div>
+      <div class="code-editor">
+        <div class="code-gutter">01<br>02<br>03<br>04<br>05<br>06<br>07</div>
+        <pre><span class="code-purple">const</span> <span class="code-blue">developer</span> = {
+  name: <span class="code-green">"Ahmed Khalid"</span>,
+  focus: [<span class="code-green">"software"</span>, <span class="code-green">"AI"</span>],
+  build<span class="code-purple">(</span>idea<span class="code-purple">)</span> {
+    <span class="code-purple">return</span> idea.<span class="code-blue">toProduct</span>();
+  }
+};</pre>
+      </div>
+      <div class="code-window-footer"><span>MAIN · STABLE</span><span>UTF-8&nbsp;&nbsp; TypeScript</span></div>
+    </div>
+    <div class="workstation-screen">
+      <div class="screen-reflection"></div>
+      <div class="screen-brand">B<span>.</span>K</div>
+      <div class="screen-caption">BUILDING WHAT'S NEXT</div>
+    </div>
+    <div class="workstation-base"><span></span></div>
+    <div class="workstation-chip"><span class="chip-pulse"></span><span>ENGINEERING<br><b>IN PROGRESS</b></span></div>
   </div>
   <div class="hero-scroll-indicator">
     <div class="scroll-line"></div>
@@ -264,32 +292,32 @@
 
       <div class="skills-cards stagger">
         <div class="skill-card">
-          <div class="skill-card-icon">⚙️</div>
+          <div class="skill-card-icon" aria-hidden="true">&lt;/&gt;</div>
           <div class="skill-card-name">Engineering</div>
           <div class="skill-card-desc">Systems thinking, clean architecture, scalable solutions.</div>
         </div>
         <div class="skill-card">
-          <div class="skill-card-icon">🧠</div>
+          <div class="skill-card-icon" aria-hidden="true">AI</div>
           <div class="skill-card-name">AI & ML</div>
           <div class="skill-card-desc">Machine learning concepts, neural networks, data analysis.</div>
         </div>
         <div class="skill-card">
-          <div class="skill-card-icon">💻</div>
+          <div class="skill-card-icon" aria-hidden="true">UI</div>
           <div class="skill-card-name">Web Dev</div>
           <div class="skill-card-desc">Frontend &amp; backend development, modern web technologies.</div>
         </div>
         <div class="skill-card">
-          <div class="skill-card-icon">🔬</div>
+          <div class="skill-card-icon" aria-hidden="true">R&amp;D</div>
           <div class="skill-card-name">Research</div>
           <div class="skill-card-desc">Technology research, documentation, continuous exploration.</div>
         </div>
         <div class="skill-card">
-          <div class="skill-card-icon">🧩</div>
+          <div class="skill-card-icon" aria-hidden="true">C++</div>
           <div class="skill-card-name">Problem Solving</div>
           <div class="skill-card-desc">Competitive programming, algorithms, logical decomposition.</div>
         </div>
         <div class="skill-card">
-          <div class="skill-card-icon">🤝</div>
+          <div class="skill-card-icon" aria-hidden="true">TEAM</div>
           <div class="skill-card-name">Collaboration</div>
           <div class="skill-card-desc">Team dynamics, version control, agile methodologies.</div>
         </div>
@@ -348,7 +376,7 @@
     <div class="achievements-layout">
       <div class="counters-grid stagger">
         <div class="counter-box">
-          <div class="counter-number"><span class="counter" data-target="251">0</span><span class="accent">+</span></div>
+          <div class="counter-number"><span class="counter" data-target="304">0</span><span class="accent">+</span></div>
           <div class="counter-label">Problems Solved</div>
         </div>
         <div class="counter-box">
@@ -356,11 +384,11 @@
           <div class="counter-label">Years of Study</div>
         </div>
         <div class="counter-box">
-          <div class="counter-number"><span class="counter" data-target="1">0</span><span class="accent">+</span></div>
+          <div class="counter-number"><span class="counter" data-target="4">0</span><span class="accent">+</span></div>
           <div class="counter-label">Projects Built</div>
         </div>
         <div class="counter-box">
-          <div class="counter-number"><span class="counter" data-target="4">0</span></div>
+          <div class="counter-number"><span class="counter" data-target="8">0</span></div>
           <div class="counter-label">Event Attended</div>
         </div>
       </div>
@@ -498,7 +526,7 @@
       </blockquote>
       <div class="goals-grid stagger">
         <div class="goal-card">
-          <span class="goal-icon">🚀</span>
+          <span class="goal-icon" aria-hidden="true">01</span>
           <div class="goal-title">Software Engineer</div>
           <p class="goal-desc">
             Land a role at a forward-thinking tech company where I can architect scalable systems
@@ -506,7 +534,7 @@
           </p>
         </div>
         <div class="goal-card">
-          <span class="goal-icon">🤖</span>
+          <span class="goal-icon" aria-hidden="true">02</span>
           <div class="goal-title">AI Specialist</div>
           <p class="goal-desc">
             Master machine learning and deep learning, building AI-powered applications that
@@ -514,7 +542,7 @@
           </p>
         </div>
         <div class="goal-card">
-          <span class="goal-icon">🌍</span>
+          <span class="goal-icon" aria-hidden="true">03</span>
           <div class="goal-title">Global Presence</div>
           <p class="goal-desc">
             Build a recognizable professional brand in the global tech ecosystem —
@@ -541,19 +569,19 @@
         </p>
         <div class="social-links">
           <a href="https://www.instagram.com/ahmed_khalid61" target="_blank" class="social-link">
-            <div class="social-link-icon">📸</div>
+            <div class="social-link-icon" aria-hidden="true">IG</div>
             <span>Instagram</span>
           </a>
           <a href="https://www.facebook.com/share/1CzVcgPtjr" target="_blank" class="social-link">
-            <div class="social-link-icon">📘</div>
+            <div class="social-link-icon" aria-hidden="true">f</div>
             <span>Facebook</span>
           </a>
           <a href="https://www.linkedin.com/in/ahmed-khalid-6a60433a1" target="_blank" class="social-link">
-            <div class="social-link-icon">💼</div>
+            <div class="social-link-icon" aria-hidden="true">in</div>
             <span>LinkedIn</span>
           </a>
           <a href="mailto:ahmed8khale162d6@gmail.com" class="social-link">
-            <div class="social-link-icon">✉️</div>
+            <div class="social-link-icon" aria-hidden="true">@</div>
             <span>ahmed8khale162d6@gmail.com</span>
           </a>
         </div>
@@ -587,7 +615,7 @@
           </button>
         </form>
         <div class="form-success" id="form-success">
-          ✦ Message received. I'll be in touch soon.
+        Message received. I'll be in touch soon.
         </div>
       </div>
     </div>
@@ -610,4 +638,4 @@
 <!-- ======================= SCRIPTS ======================== -->
 <script src="script.js"></script>
 </body>
-</html> 
+</html>
